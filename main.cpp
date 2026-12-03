@@ -39,18 +39,36 @@ void text_contains() {
     (void)found;
 }
 
+void swap_values() {
+    int a = 5, b = 11;
+    int tmp = a;
+    a = b;
+    b = tmp;
+    (void)a;
+    (void)b;
+}
+
+void geometric_sum() {
+    int acc = 0;
+    int term = 1;
+    for (int i = 0; i < 8; ++i) { acc += term; term *= 2; }
+    (void)acc;
+}
+
 extern "C" int mellow_willow();
-extern "C" void amber_canyon();
-extern "C" void frost_marble();
-extern "C" void vivid_spruce();
+extern "C" void calm_prism();
+extern "C" void ivory_beacon();
+extern "C" void clever_orbit();
 
 int main() {
     sum_pair();
     vector_reverse();
     factorial_sum();
     text_contains();
-    amber_canyon();
-    frost_marble();
-    vivid_spruce();
+    swap_values();
+    geometric_sum();
+    calm_prism();
+    ivory_beacon();
+    clever_orbit();
     return mellow_willow();
 }
