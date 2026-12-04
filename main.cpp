@@ -34,20 +34,43 @@ void geometric_sum() {
     (void)acc;
 }
 
+void sum_pair() {
+    int left = 3;
+    int right = 9;
+    int total = left + right;
+    (void)total;
+}
+
+void text_contains() {
+    std::string text = "hidden harbor";
+    std::string part = "harbor";
+    bool found = false;
+    for (std::size_t i = 0; i + part.size() <= text.size(); ++i) {
+        bool match = true;
+        for (std::size_t j = 0; j < part.size(); ++j) {
+            if (text[i + j] != part[j]) { match = false; break; }
+        }
+        if (match) { found = true; break; }
+    }
+    (void)found;
+}
+
 extern "C" int mellow_willow();
-extern "C" void bright_haven();
-extern "C" void sable_ripple();
-extern "C" void gentle_meadow();
-extern "C" void radiant_crescent();
+extern "C" void cobalt_orbit();
+extern "C" void cedar_thorn();
+extern "C" void brisk_willow();
+extern "C" void radiant_bridge();
 
 int main() {
     vector_reverse();
     factorial_sum();
     swap_values();
     geometric_sum();
-    bright_haven();
-    sable_ripple();
-    gentle_meadow();
-    radiant_crescent();
+    sum_pair();
+    text_contains();
+    cobalt_orbit();
+    cedar_thorn();
+    brisk_willow();
+    radiant_bridge();
     return mellow_willow();
 }
